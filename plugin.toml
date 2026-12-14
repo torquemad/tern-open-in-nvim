@@ -1,0 +1,6 @@
+schema = 1
+id = "open-in-nvim"
+name = "Open in Neovim / Vim"
+version = "0.1.0"
+description = "File-link clicks in panes open in nvim (default) or vim."
+window = "window.luau"
